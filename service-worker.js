@@ -1,5 +1,5 @@
-const CACHE = 'vilos-cuts-v6';
-const ASSETS = ['./','./index.html','./dashboard-vilos.html','./manifest.webmanifest','./cloud-config.js','./logo-vilos.png','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
+const CACHE = 'vilos-cuts-v7';
+const ASSETS = ['./','./index.html','./manifest.webmanifest','./cloud-config.js','./logo-vilos.png','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
